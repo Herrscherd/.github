@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194" height="38" viewBox="0 0 194 38"><style>
+.bg{fill:#ffffff}.edge{stroke:#d1d9e0}.t1{fill:#1f2328}.t2{fill:#59636e}.t3{fill:#818b98}.soft{fill:#f6f8fa}
+@media (prefers-color-scheme: dark){.bg{fill:#151b23}.edge{stroke:#3d444d}.t1{fill:#f0f6fc}.t2{fill:#9198a1}.t3{fill:#6e7681}.soft{fill:#212830}}
+</style><rect class="soft edge" x="1" y="1" width="192" height="36" rx="19" stroke-width="1.5"/><circle cx="20" cy="19" r="5" fill="#7c3aed"/><text class="t1" x="33" y="24.5" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16">obsidian-memory</text></svg>
